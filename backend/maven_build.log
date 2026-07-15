@@ -1,0 +1,23 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.smartspace:smartspace-ai >--------------------
+[INFO] Building SmartSpace AI 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.0:clean (default-clean) @ smartspace-ai ---
+[INFO] Deleting C:\Users\SANTHIYA S\Desktop\SmartSpace\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ smartspace-ai ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ smartspace-ai ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 50 source files with javac [debug parameters release 21] to target\classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.657 s
+[INFO] Finished at: 2026-07-07T15:10:15+05:30
+[INFO] ------------------------------------------------------------------------

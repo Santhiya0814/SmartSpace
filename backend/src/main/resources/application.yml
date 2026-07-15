@@ -1,0 +1,56 @@
+# ============================================
+# SmartSpace AI - Application Configuration
+# ============================================
+
+spring:
+  application:
+    name: SmartSpace AI
+
+  # MongoDB Configuration (Local dev default, override with MONGODB_URI for Atlas)
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb+srv://santhiya:SmartSpace%40123@cluster0.j6hqnru.mongodb.net/smartspace_db?retryWrites=true&w=majority&appName=Cluster0}
+      database: smartspace_db
+
+  # Jackson Configuration
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+# Server Configuration
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+# JWT Configuration
+app:
+  jwt:
+    secret: ${JWT_SECRET:SmartSpaceAI2024SuperSecretKeyThatIsAtLeast256BitsLongForHS256Algorithm}
+    expiration-ms: 86400000  # 24 hours
+    issuer: SmartSpace AI
+
+# Logging
+logging:
+  level:
+    root: INFO
+    com.smartspace: DEBUG
+    org.springframework.security: INFO
+    org.springframework.data.mongodb: INFO
+
+# Actuator Configuration
+management:
+  endpoints:
+    web:
+      base-path: /actuator
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when-authorized
+      probes:
+        enabled: true
+  info:
+    env:
+      enabled: true

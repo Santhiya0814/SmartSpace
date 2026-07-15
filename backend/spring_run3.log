@@ -1,0 +1,73 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.smartspace:smartspace-ai >--------------------
+[INFO] Building SmartSpace AI 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.1:run (default-cli) > test-compile @ smartspace-ai >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ smartspace-ai ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ smartspace-ai ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 50 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ smartspace-ai ---
+[INFO] skip non existing resourceDirectory C:\Users\SANTHIYA S\Desktop\SmartSpace\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ smartspace-ai ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.4.1:run (default-cli) < test-compile @ smartspace-ai <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.1:run (default-cli) @ smartspace-ai ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-07-07T15:49:46.249+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] com.smartspace.SmartSpaceApplication     : Starting SmartSpaceApplication using Java 23.0.1 with PID 25084 (C:\Users\SANTHIYA S\Desktop\SmartSpace\backend\target\classes started by SANDHIYA in C:\Users\SANTHIYA S\Desktop\SmartSpace\backend)
+2026-07-07T15:49:46.253+05:30 DEBUG 25084 --- [SmartSpace AI] [  restartedMain] com.smartspace.SmartSpaceApplication     : Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-07-07T15:49:46.256+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] com.smartspace.SmartSpaceApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-07-07T15:49:46.363+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-07T15:49:46.364+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-07T15:49:47.605+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2026-07-07T15:49:47.721+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 107 ms. Found 5 MongoDB repository interfaces.
+2026-07-07T15:49:48.453+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-07-07T15:49:48.475+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-07T15:49:48.475+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-07-07T15:49:48.537+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-07T15:49:48.539+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2173 ms
+2026-07-07T15:49:48.579+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] c.smartspace.security.JwtTokenProvider   : JWT token provider initialised – issuer: SmartSpace AI
+2026-07-07T15:49:48.779+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] org.mongodb.driver.client                : MongoClient with metadata {"driver": {"name": "mongo-java-driver|sync|spring-boot", "version": "5.2.1"}, "os": {"type": "Windows", "name": "Windows 11", "architecture": "amd64", "version": "10.0"}, "platform": "Java/Oracle Corporation/23.0.1+11-39"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=null, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=null, transportSettings=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@45f248e5, com.mongodb.Jep395RecordCodecProvider@4f99ebec, com.mongodb.KotlinCodecProvider@48a2b8eb]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[localhost:27017], srvServiceName=mongodb, mode=SINGLE, requiredClusterType=UNKNOWN, requiredReplicaSetName='null', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='15 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverMonitoringMode=AUTO, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=false, invalidHostNameAllowed=false, context=null}, applicationName='null', compressorList=[], uuidRepresentation=JAVA_LEGACY, serverApi=null, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null, timeoutMS=null}
+2026-07-07T15:49:48.834+05:30  INFO 25084 --- [SmartSpace AI] [localhost:27017] org.mongodb.driver.cluster               : Monitor thread successfully connected to server with description ServerDescription{address=localhost:27017, type=STANDALONE, cryptd=false, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=27314900, minRoundTripTimeNanos=0}
+2026-07-07T15:49:49.364+05:30 DEBUG 25084 --- [SmartSpace AI] [  restartedMain] c.s.security.JwtAuthenticationFilter     : Filter 'jwtAuthenticationFilter' configured for use
+2026-07-07T15:49:49.406+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-07-07T15:49:49.613+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-07-07T15:49:50.296+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-07-07T15:49:50.307+05:30  INFO 25084 --- [SmartSpace AI] [  restartedMain] com.smartspace.SmartSpaceApplication     : Started SmartSpaceApplication in 4.787 seconds (process running for 5.55)
+2026-07-07T15:49:50.474+05:30 DEBUG 25084 --- [SmartSpace AI] [  restartedMain] com.smartspace.seeder.DataSeeder         : Default admin already exists. Skipping seeding.
+2026-07-07T15:49:50.485+05:30 DEBUG 25084 --- [SmartSpace AI] [  restartedMain] com.smartspace.seeder.DataSeeder         : Floor plan templates already exist. Skipping seeding.
+2026-07-07T15:51:25.701+05:30  INFO 25084 --- [SmartSpace AI] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-07T15:51:25.702+05:30  INFO 25084 --- [SmartSpace AI] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-07T15:51:25.703+05:30  INFO 25084 --- [SmartSpace AI] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-07-07T15:51:25.887+05:30  INFO 25084 --- [SmartSpace AI] [nio-8080-exec-1] c.smartspace.controller.AuthController   : Registration request received for email: santhiya0814@gmail.com
+2026-07-07T15:51:25.888+05:30  INFO 25084 --- [SmartSpace AI] [nio-8080-exec-1] com.smartspace.service.AuthService       : Attempting to register user with email: santhiya0814@gmail.com
+2026-07-07T15:51:25.894+05:30  WARN 25084 --- [SmartSpace AI] [nio-8080-exec-1] com.smartspace.service.AuthService       : Registration failed — email already exists: santhiya0814@gmail.com
+2026-07-07T15:51:25.898+05:30 ERROR 25084 --- [SmartSpace AI] [nio-8080-exec-1] c.s.exception.GlobalExceptionHandler     : Duplicate resource: User already exists with email: santhiya0814@gmail.com
+2026-07-07T15:51:25.931+05:30  WARN 25084 --- [SmartSpace AI] [nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.smartspace.exception.DuplicateResourceException: User already exists with email: santhiya0814@gmail.com]
+2026-07-07T15:51:39.517+05:30  INFO 25084 --- [SmartSpace AI] [nio-8080-exec-2] c.smartspace.controller.AuthController   : Login request received for email: santhiya0814@gmail.com
+2026-07-07T15:51:39.517+05:30  INFO 25084 --- [SmartSpace AI] [nio-8080-exec-2] com.smartspace.service.AuthService       : User login attempt for email: santhiya0814@gmail.com
+2026-07-07T15:51:39.729+05:30 DEBUG 25084 --- [SmartSpace AI] [nio-8080-exec-2] c.smartspace.security.JwtTokenProvider   : Generated JWT for userId=6a4cd1493f7641179f8342d4 role=USER expires=Wed Jul 08 15:51:39 IST 2026
+2026-07-07T15:51:39.730+05:30  INFO 25084 --- [SmartSpace AI] [nio-8080-exec-2] com.smartspace.service.AuthService       : User logged in successfully: santhiya0814@gmail.com
+2026-07-07T15:51:39.732+05:30  INFO 25084 --- [SmartSpace AI] [nio-8080-exec-2] c.smartspace.controller.AuthController   : User logged in successfully: santhiya0814@gmail.com
